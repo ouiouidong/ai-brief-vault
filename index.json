@@ -1,0 +1,18 @@
+[
+  {
+    "date": "2026-03-03",
+    "title": "Agent推理新范式与生态观察",
+    "tags": ["Agent", "推理", "可解释AI", "地缘政治", "框架"],
+    "source": "AI Tech Radar",
+    "tldr": "LLM推理从自然语言走向程序化执行（Graph-as-Code）；多步Agent存在Goal Drift风险需runtime监控；Agent框架爆炸期真正价值在runtime而非framework，DeepSeek供应链出现地缘分化信号。",
+    "file": "briefs/2026/2026-03-03.md"
+  },
+  {
+    "date": "2026-03-04",
+    "title": "Agent评测与工具生态进展",
+    "tags": ["Agent", "评测", "MCP", "可观测性", "工具"],
+    "source": "AI Tech Radar",
+    "tldr": "RL探索引入语言策略层（SGE）、Agent评测开始关注流程合规（PAE）；MCP生态向可运维编排演进，多Agent架构需从任务结构入手而非堆数量。",
+    "file": "briefs/2026/2026-03-04.md"
+  }
+]
